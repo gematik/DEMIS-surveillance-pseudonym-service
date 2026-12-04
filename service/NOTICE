@@ -43,7 +43,6 @@ This project includes:
   Hibernate Validator Engine under Apache License 2.0
   HikariCP under The Apache Software License, Version 2.0
   istack common utility code runtime under Eclipse Distribution License - v 1.0
-  Jackson datatype: JSR310 under The Apache Software License, Version 2.0
   Jackson-annotations under The Apache Software License, Version 2.0
   Jackson-core under The Apache Software License, Version 2.0
   jackson-databind under The Apache Software License, Version 2.0
@@ -108,6 +107,7 @@ This project includes:
   service-base under EUPL-1.2
   SLF4J API Module under MIT
   SnakeYAML under Apache License, Version 2.0
+  SnakeYAML Engine under Apache License, Version 2.0
   Spring AOP under Apache License, Version 2.0
   Spring Aspects under Apache License, Version 2.0
   Spring Beans under Apache License, Version 2.0
@@ -187,9 +187,9 @@ This project includes:
   surveillance-pseudonym-db-schema under Licensed under the EUPL 1.2
   surveillance-pseudonym-service under Licensed under the EUPL 1.2
   Swagger UI under Apache-2.0
-  swagger-annotations-jakarta under Apache License 2.0
-  swagger-core-jakarta under Apache License 2.0
-  swagger-models-jakarta under Apache License 2.0
+  swagger-annotations under Apache License 2.0
+  swagger-core under Apache License 2.0
+  swagger-models under Apache License 2.0
   Testcontainers :: Database-Commons under MIT
   Testcontainers :: JDBC under MIT
   Testcontainers :: JDBC :: PostgreSQL under MIT
