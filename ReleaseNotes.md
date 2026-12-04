@@ -2,6 +2,12 @@
  
 # Release Notes Surveillance-Pseudonym-Service
 
+## Release 1.2.3
+- Updated minor/patch versions of dependencies
+- updated docker base image to gematik1/osadl-alpine-openjdk25-jre:1.1.4
+- updated spring-parent to 4.1.20
+- switched to jackson 3
+
 ## Release 1.2.2
 - Updated minor/patch versions of dependencies
 - Requests with pseudonyms belonging to different chains now return status code 422 instead of 500
